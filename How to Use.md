@@ -34,3 +34,15 @@ Ready-made badges can be added to your layout like this:
 ```
 That will add a Facebook, Vimeo, and Spotify badge to your layout. Click [here](https://github.com/theDazzler/droidicon/wiki/Premade-Badges-List) for a list of all ready-made badges.
 
+# Custom Badges
+Custom Badges can be added to your app in xml. To add a badge, do this:
+```
+<com.thedazzler.droidicon.badges.DroidiconBadge
+   android:layout_width="wrap_content"
+   android:layout_height="wrap_content"
+   droidicon:db_bg_color="@color/blue"
+   droidicon:db_icon_color="@color/white"
+   droidicon:db_icon="fa-user"
+/>
+```
+That will add a badge with a blue background color and white icon. The icon will be the [FontAwesome](http://fontawesome.io/) icon "fa-user".
