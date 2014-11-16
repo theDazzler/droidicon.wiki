@@ -13,23 +13,24 @@ Here is an example:
 
 # Premade Badges
 Premade badges can be added to your layout like this:
-```<com.thedazzler.droidicon.badges.FacebookDroidiconBadge
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginRight="4dp"
-                    />
+```
+<com.thedazzler.droidicon.badges.FacebookDroidiconBadge
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginRight="4dp"
+/>
 
-                <com.thedazzler.droidicon.badges.VimeoDroidiconBadge
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginRight="4dp"
-                    />
+<com.thedazzler.droidicon.badges.VimeoDroidiconBadge
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginRight="4dp"
+/>
 
-                <com.thedazzler.droidicon.badges.SpotifyDroidiconBadge
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginRight="4dp"
-                    />
+<com.thedazzler.droidicon.badges.SpotifyDroidiconBadge
+   android:layout_width="wrap_content"
+   android:layout_height="wrap_content"
+   android:layout_marginRight="4dp"
+/>
 ```
 
 
