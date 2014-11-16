@@ -1,10 +1,11 @@
-<h3>Example</h3>
+<h3>Usage Example</h3>
 ```
 <com.thedazzler.droidicon.badges.FacebookDroidiconBadge
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
 />
 ```
+<h3>List</h3>
 * **Android** - AndroidDroidiconBadge
 * **Behance** - BehanceDroidiconBadge
 * **Dribble** - DribbleDroidiconBadge
