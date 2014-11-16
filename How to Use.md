@@ -79,7 +79,7 @@ The alpha value can range from 0-255. 0 means the icon will be invisible, and 25
 droidicon:db_icon_padding="20dp"
 ```
 
-The list of attributes for a DroidiconBadge is here
+The list of attributes for a DroidiconBadge is [here](https://github.com/theDazzler/droidicon/wiki/Custom-attributes-list)
 
 # Custom Icons
 The easiest way to add icons without the background is to do it programmatically.
