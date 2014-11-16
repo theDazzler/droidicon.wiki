@@ -62,7 +62,7 @@ You can add a stroke to the icon by doing this:
 ```
 This will add a 5 pixel orange stroke to the "fa-user" icon.
 
-<h3>Change size</h3>
+<h3>change size</h3>
 ```
 droidicon:db_size="40dp"
 ```
@@ -73,6 +73,11 @@ creates a badge that fits inside a 40dp x 40dp square
 droidicon:db_alpha="125"
 ```
 The alpha value can range from 0-255. 0 means the icon will be invisible, and 255 means it will be full color.
+
+<h3>change padding to create more or less space between icon and badge circle</h3>
+```
+droidicon:db_icon_padding="20dp"
+```
 
 # Custom Icons
 The easiest way to add icons without the background is to do it programmatically.
