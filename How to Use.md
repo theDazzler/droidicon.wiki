@@ -20,7 +20,7 @@ Here is an example:
 ```
 That's it!
 
-<h1>Usage</h1>
+<h1>3. Usage</h1>
 
 # Ready-made Badges
 Ready-made badges can be added to your layout like this:
