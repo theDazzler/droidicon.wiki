@@ -1,4 +1,4 @@
-<h1>DroidiconBadge</1>
+<h1>DroidiconBadge</h1>
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
