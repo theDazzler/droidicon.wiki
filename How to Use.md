@@ -1,5 +1,5 @@
 Welcome to the droidicon wiki!
-<h1>1. Add library project</h1>
+<h1>Add library project</h1>
 <h3>Android Studio</h3>
 1. Download and extract .zip
 2. create libraries folder in your Android Studio project
@@ -8,7 +8,7 @@ Welcome to the droidicon wiki!
 5. Add ```include ':libraries:droidicon'``` to your settings.gradle file
 6. Click the "sync project with gradle files" button and you're good to go
 <br>
-<h1>2.Setup</h1>
+<h1>Setup</h1>
 Add this ```xmlns:droidicon="http://schemas.android.com/apk/res-auto"``` to the top of your xml layout file. 
 Here is an example:
 ```
@@ -20,7 +20,7 @@ Here is an example:
 ```
 That's it!
 
-<h1>3. Usage</h1>
+<h1>Usage</h1>
 
 # Ready-made Badges
 Ready-made badges can be added to your layout like this:
