@@ -17,6 +17,7 @@ Here is an example:
     android:layout_height="wrap_content"
     android:padding="4dp" >
 ```
+That's it!
 
 <h1>3. Usage</h1>
 
