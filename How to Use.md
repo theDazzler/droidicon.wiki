@@ -67,3 +67,29 @@ You can add transparency to the icon by adding
 droidicon:db_alpha="125"
 ```
 The alpha value can range from 0-255. 0 means the icon will be invisible, and 255 means it will be full color.
+
+# Custom Icons
+The easiest way to add icons without the background is to do it programmatically.
+```
+iconView = findViewById(R.id.test_icon);
+
+IconicFontDrawable iconicFontDrawable = new IconicFontDrawable(this.getApplicationContext());
+iconicFontDrawable.setIcon("fa-thumbs-up");
+iconicFontDrawable.setIconColor(getResources().getColor(R.color.light_blue));
+
+iconView.setBackground(iconicFontDrawable);
+```
+This will create a light blue thumbs-up icon without the circular background.
+
+You can also add a stroke:
+```
+iconView = findViewById(R.id.test_icon);
+
+IconicFontDrawable iconicFontDrawable = new IconicFontDrawable(this.getApplicationContext());
+iconicFontDrawable.setIcon("fa-thumbs-up");
+iconicFontDrawable.setIconColor(getResources().getColor(R.color.light_blue));
+iconicFontDrawable.setContourColor(getResources().getColor(R.color.dark_blue));
+iconicFontDrawable.setContourWidth(5);
+iconicFontDrawable.drawContour(true);
+
+```
