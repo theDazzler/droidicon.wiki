@@ -1,14 +1,14 @@
 Welcome to the droidicon wiki!
-<h1>Add library project</h1>
+<h1>1. Add library project</h1>
 <h3>Android Studio</h3>
 1. Download and extract .zip
 2. create libraries folder in your Android Studio project
-3. add the folder 'droidicon' to your libraries folder
-4. Add this ```compile project(':libraries:droidicon')``` to your project's build.gradle file
-5. Add ```include ':libraries:droidicon'``` to your settings.gradle file
-6. Click the "sync project with gradle files" button and you're good to go
-<br>
-<h1>Setup</h1>
+* add the folder 'droidicon' to your libraries folder
+* Add this ```compile project(':libraries:droidicon')``` to your project's build.gradle file
+* Add ```include ':libraries:droidicon'``` to your settings.gradle file
+* Click the "sync project with gradle files" button and you're good to go
+
+<h1>2. Setup</h1>
 Add this ```xmlns:droidicon="http://schemas.android.com/apk/res-auto"``` to the top of your xml layout file. 
 Here is an example:
 ```
