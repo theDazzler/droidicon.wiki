@@ -1,5 +1,5 @@
 Welcome to the droidicon wiki!
-<h1>1. Install</h1>
+<h1>1. Add library project</h1>
 <h3>Android Studio</h3>
 1. Download and extract .zip
 2. create libraries folder in your Android Studio project
