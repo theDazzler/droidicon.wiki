@@ -62,7 +62,7 @@ You can add a stroke to the icon by doing this:
 ```
 This will add a 5 pixel orange stroke to the "fa-user" icon.
 
-You can add transparency to the icon by adding
+<h3>add transparency</h3>
 ```
 droidicon:db_alpha="125"
 ```
@@ -81,7 +81,7 @@ iconView.setBackground(iconicFontDrawable);
 ```
 This will create a light blue thumbs-up icon without the circular background.
 
-You can also add a stroke:
+<h3>You can also add a stroke</h3>
 ```
 iconView = findViewById(R.id.test_icon);
 
@@ -92,4 +92,7 @@ iconicFontDrawable.setContourColor(getResources().getColor(R.color.dark_blue));
 iconicFontDrawable.setContourWidth(5);
 iconicFontDrawable.drawContour(true);
 
+iconView.setBackground(iconicFontDrawable);
 ```
+
+
