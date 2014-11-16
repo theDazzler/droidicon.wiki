@@ -61,3 +61,9 @@ You can add a stroke to the icon by doing this:
  />
 ```
 This will add a 5 pixel orange stroke to the "fa-user" icon.
+
+You can add transparency to the icon by adding
+```
+droidicon:db_alpha="125"
+```
+The alpha value can range from 0-255. 0 means the icon will be invisible, and 255 means it will be full color.
