@@ -1,3 +1,3 @@
 Welcome to the droidicon wiki!
 
-How to Use
+[How to Use](https://github.com/theDazzler/droidicon/wiki/How-to-Use)
