@@ -7,6 +7,7 @@ Welcome to the droidicon wiki!
 4. Add this ```compile project(':libraries:droidicon')``` to your project's build.gradle file
 5. Add ```include ':libraries:droidicon'``` to your settings.gradle file
 6. Click the "sync project with gradle files" button and you're good to go
+<br>
 <h1>2. Setup</h1>
 Add this ```xmlns:droidicon="http://schemas.android.com/apk/res-auto"``` to the top of your xml layout file. 
 Here is an example:
