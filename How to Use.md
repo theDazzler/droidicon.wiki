@@ -45,4 +45,4 @@ Custom Badges can be added to your app in xml. To add a badge, do this:
    droidicon:db_icon="fa-user"
 />
 ```
-That will add a badge with a blue background color and white icon. The icon will be the [FontAwesome](http://fontawesome.io/) icon "fa-user".
+That will add a badge with a blue background color and white icon. The icon will be the [FontAwesome](http://fontawesome.io/icons/) icon "fa-user".
