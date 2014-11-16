@@ -1,4 +1,5 @@
 <h1>DroidiconBadge</1>
+```
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <declare-styleable name="DroidiconBadge">
@@ -11,6 +12,6 @@
         <attr name="db_draw_contour" format="boolean" />
         <attr name="db_contour_width" format="integer" />
         <attr name="db_alpha" format="integer" />
-
     </declare-styleable>
 </resources>
+```
