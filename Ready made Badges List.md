@@ -1,4 +1,4 @@
-Example
+<h3>Example</h3>
 ```
 <com.thedazzler.droidicon.badges.FacebookDroidiconBadge
     android:layout_width="wrap_content"
