@@ -1,6 +1,7 @@
 Welcome to the droidicon wiki!
 <h1>1. Install</h1>
-Add library to your project
+<h3>Android Studio</h3>
+1. Add library to your project
 <h1>2. Setup</h1>
 Add this ```xmlns:droidicon="http://schemas.android.com/apk/res-auto"``` to the top of your xml layout file. 
 Here is an example:
