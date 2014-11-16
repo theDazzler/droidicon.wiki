@@ -11,8 +11,8 @@ Here is an example:
     android:padding="4dp" >
 ```
 
-# Premade Badges
-Premade badges can be added to your layout like this:
+# Ready-made Badges
+Ready-made badges can be added to your layout like this:
 ```
 <com.thedazzler.droidicon.badges.FacebookDroidiconBadge
     android:layout_width="wrap_content"
@@ -32,5 +32,5 @@ Premade badges can be added to your layout like this:
    android:layout_marginRight="4dp"
 />
 ```
-That will add a Facebook, Vimeo, and Spotify badge to your layout. Click here for a list of all premade badges.
+That will add a Facebook, Vimeo, and Spotify badge to your layout. Click here for a list of all ready-made badges.
 
