@@ -46,3 +46,18 @@ Custom Badges can be added to your app in xml. To add a badge, do this:
 />
 ```
 That will add a badge with a blue background color and white icon. The icon will be the [FontAwesome](http://fontawesome.io/icons/) icon "fa-user".
+
+You can add a stroke to the icon by doing this:
+```
+<com.thedazzler.droidicon.badges.DroidiconBadge
+   android:layout_width="wrap_content"
+   android:layout_height="wrap_content"
+   droidicon:db_bg_color="@color/blue"
+   droidicon:db_icon_color="@color/white"
+   droidicon:db_icon="fa-user"
+   droidicon:db_draw_contour="true"
+   droidicon:db_contour_width="5"
+   droidicon:db_contour_color="@color/orange"
+ />
+```
+This will add a 5 pixel orange stroke to the "fa-user" icon.
