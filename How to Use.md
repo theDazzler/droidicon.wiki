@@ -94,10 +94,10 @@ The list of all custom attributes for DroidiconBadge is [here](https://github.co
 
 # Custom Icons
 Icon names are like this:
-**FontAwesome icons**: use prefix "fa". i.e "fa-user"
-**Entypo icons**: use prefix "entypo". i.e "entypo-phone"
-**Entypo social icons**: uses prefix "esocial". i.e "esocial-c-tumblr"
-**Iconic icons**: use prefix "iconic". i/e "iconic-download"
+* **FontAwesome icons**: use prefix "fa". i.e "fa-user"
+* **Entypo icons**: use prefix "entypo". i.e "entypo-phone"
+* **Entypo social icons**: uses prefix "esocial". i.e "esocial-c-tumblr"
+* **Iconic icons**: use prefix "iconic". i/e "iconic-download"
 
 The easiest way to add icons without the background is to do it programmatically.
 ```
