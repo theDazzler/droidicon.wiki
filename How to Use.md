@@ -4,7 +4,7 @@ Welcome to the droidicon wiki!
 Add this to your build.gradle file:
 ```
 dependencies {
-    compile 'com.github.theDazzler:droidicon:0.1.2@aar'
+    compile 'com.github.theDazzler:droidicon:0.1.3@aar'
 }
 ```
 
