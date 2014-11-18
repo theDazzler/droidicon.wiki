@@ -94,6 +94,7 @@ The list of all custom attributes for DroidiconBadge is [here](https://github.co
 
 # Custom Icons
 Icon names are like this:
+* **Google Material Design icons**: use prefix "gmd". i.e "gmd-phone-bluetooth-speaker"
 * **FontAwesome icons**: use prefix "fa". i.e "fa-user"
 * **Entypo icons**: use prefix "entypo". i.e "entypo-phone"
 * **Entypo social icons**: uses prefix "esocial". i.e "esocial-c-tumblr"
