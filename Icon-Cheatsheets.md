@@ -1,4 +1,4 @@
-To name for the icons are PREFIX + icon name. For example, FontAwesome's prefix is "fa", so the string would be "fa-user" for the user icon.
+To name for the icons are PREFIX + icon name. For example, FontAwesome's prefix is "fa", so the string would be "fa-birthday-cake" for the birthday cake icon.
 ### Prefixes
 * Google Material Design - "gmd"
 * FontAwesome - "fa"
