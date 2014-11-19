@@ -14,4 +14,4 @@ To name for the icons are PREFIX + icon name. For example, FontAwesome's prefix 
 * [Entypo](http://www.entypo.com/) 
 
 ## Meteocons
-![meteocons](https://github.com/theDazzler/droidicon/blob/master/icon_cheatsheets/meteocons_cheatsheet.png)
+<img src='https://github.com/theDazzler/droidicon/blob/master/icon_cheatsheets/meteocons_cheatsheet.png' width = 100% >
