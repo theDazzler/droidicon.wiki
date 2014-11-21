@@ -49,7 +49,7 @@ Ready-made badges can be added to your layout like this:
    android:layout_marginRight="4dp"
 />
 ```
-That will add a Facebook, Vimeo, and Spotify badge to your layout. Click [here](https://github.com/theDazzler/droidicon/wiki/Premade-Badges-List) for a list of all ready-made badges.
+That will add a Facebook, Vimeo, and Spotify badge to your layout. Click [here](https://github.com/theDazzler/droidicon/wiki/Ready-made-Badges-List) for a list of all ready-made badges.
 
 # Custom Badges
 Custom Badges can be added to your app in xml. To add a badge, do this:
