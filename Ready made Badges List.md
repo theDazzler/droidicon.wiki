@@ -33,4 +33,4 @@
 * **YouTube** - YoutubeDroidiconBadgeyoutube
 
 
-![ready-made badges](https://github.com/theDazzler/droidicon/blob/master/screenshots/screen1_framed.png)
+![ready-made badges](https://github.com/theDazzler/droidicon/blob/master/screenshots/screen1_framed.jpg)
