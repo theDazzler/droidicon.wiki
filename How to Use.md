@@ -4,9 +4,11 @@ Welcome to the droidicon wiki!
 Add this to your build.gradle file:
 ```
 dependencies {
-    compile 'com.github.theDazzler:droidicon:0.1.4@aar'
+    compile 'com.github.theDazzler:droidicon:x.y.z@aar'
 }
 ```
+
+replace 'x.y.z' with version number you wish to use
 
 ```
 repositories {
