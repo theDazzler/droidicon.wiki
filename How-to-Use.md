@@ -107,6 +107,7 @@ Icon names are like this:
 * **Entypo icons**: use prefix "entypo". i.e "entypo-phone"
 * **Entypo social icons**: uses prefix "esocial". i.e "esocial-c-tumblr"
 * **Iconic icons**: use prefix "iconic". i.e "iconic-download"
+* **Unicode icons** use prefix "unicode", with the unicode value. i.e "unicode-0x5672"
 
 The easiest way to add icons without the background is to do it programmatically.
 ```
