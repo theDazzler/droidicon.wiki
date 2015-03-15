@@ -108,6 +108,7 @@ Icon names are like this:
 * **Entypo social icons**: uses prefix "esocial". i.e "esocial-c-tumblr"
 * **Iconic icons**: use prefix "iconic". i.e "iconic-download"
 * **Unicode icons** use prefix "unicode", with the unicode value. i.e "unicode-0x5672"
+* **YOUR own icons** Convert and merge all your own icons into a font file(.ttf/.otf..etc, there are plenty of tools available that can convert svg files into fonts, like [IcoMoon](https://icomoon.io/app/)) and name the prefix to anything you like.
 
 The easiest way to add icons without the background is to do it programmatically.
 ```
