@@ -112,12 +112,20 @@ Icon names are like this:
 The easiest way to add icons without the background is to do it programmatically.
 ```
 iconView = findViewById(R.id.test_icon);
+iconImageView = (ImageView)findViewById(R.id.some_image_view);
 
 IconicFontDrawable iconicFontDrawable = new IconicFontDrawable(this.getApplicationContext());
 iconicFontDrawable.setIcon("fa-thumbs-up");
 iconicFontDrawable.setIconColor(getResources().getColor(R.color.light_blue));
 
+//setBackground will fulfill the whole view with icon
 iconView.setBackground(iconicFontDrawable);
+
+//OR...set the width and height to the icon and use it as bounded drawables
+iconicFontDrawable..setIntrinsicWidth(x);
+iconicFontDrawable..setIntrinsicHeight(y);
+//setImageDrawable to ImageView
+iconImageView.setImageDrawable(iconicFontDrawable);
 ```
 This will create a light blue thumbs-up icon without the circular background.
 
