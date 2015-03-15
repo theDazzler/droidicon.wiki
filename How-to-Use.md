@@ -130,6 +130,32 @@ iconImageView.setImageDrawable(iconicFontDrawable);
 ```
 This will create a light blue thumbs-up icon without the circular background.
 
+<h3>Init YOUR own icons set</h3>
+1. Generate a font file, and put it into res/raw/
+2. Init your own icons set in app, before you use them.
+```
+//Init your icons name-val mapping
+Map<String, Integer> customMap = new HashMap<String, Integer>();
+customMap.put("custom-1", 0xe600);
+customMap.put("custom-2", 0xe601);
+customMap.put("custom-3", 0xe602);
+
+/**Create a CustomTypefaceHolder
+* The params in the constructor are:
+*  - Prefix name: the prefix you would like to use, make sure this one matches whatever you have in your name-val mapping.
+*  - The font file resource: e.g. Your font file is under res/raw/custom.ttf then put 'R.raw.custom' here.
+*  - Name-val map: the name-val mapping you created before.
+**/
+CustomTypefaceHolder customTypefaceHolder = new CustomTypefaceHolder("custom", R.raw.custom, customMap);
+
+//Add it to TypefaceManager.
+TypefaceManager.getInstance().addNewTypefaceHolder(customTypefaceHolder);
+
+//That's it! Use it in your app
+IconicFontDrawable customDrawable1 = new IconicFontDrawable(context);
+customDrawable1.setIcon("custom-1");
+```
+
 <h3>add a stroke</h3>
 ```
 iconView = findViewById(R.id.test_icon);
