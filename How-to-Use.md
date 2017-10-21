@@ -141,14 +141,14 @@ The params in the constructor are:
 *   - The font file resource: e.g. Your font file is under res/raw/custom.ttf then put 'R.raw.custom' here.
 *   - Name-val map: the name-val mapping you created before.
 
-    CustomTypefaceHolder customTypefaceHolder = new CustomTypefaceHolder("custom", R.raw.custom, customMap);
-    
-    //Add it to TypefaceManager.
-    TypefaceManager.getInstance().addNewTypefaceHolder(customTypefaceHolder);
+>     CustomTypefaceHolder customTypefaceHolder = new CustomTypefaceHolder("custom", R.raw.custom, customMap);
+>     
+>     //Add it to TypefaceManager.
+>     TypefaceManager.getInstance().addNewTypefaceHolder(customTypefaceHolder);
 
-    //That's it! Use it in your app
-    IconicFontDrawable customDrawable1 = new IconicFontDrawable(context);
-    customDrawable1.setIcon("custom-1");
+>     //That's it! Use it in your app
+>     IconicFontDrawable customDrawable1 = new IconicFontDrawable(context);
+>     customDrawable1.setIcon("custom-1");
 
 
 <h3>add a stroke</h3>
