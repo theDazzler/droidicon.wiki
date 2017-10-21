@@ -2,30 +2,29 @@ Welcome to the droidicon wiki!
 <h1>1. Add library project</h1>
 <h3>Android Studio</h3>
 Add this to your build.gradle file:
-```
-dependencies {
-    compile 'com.github.theDazzler:droidicon:x.y.z@aar'
-}
-```
+
+    dependencies {
+        compile 'com.github.theDazzler:droidicon:x.y.z@aar'
+    }
+
 
 replace 'x.y.z' with version number you wish to use
 
-```
-repositories {
-        mavenCentral()
-    }
-```
+
+    repositories {
+            mavenCentral()
+        }
 
 <h1>2. Setup</h1>
-Add this ```xmlns:droidicon="http://schemas.android.com/apk/res-auto"``` to the top of your xml layout file. 
+Add this `xmlns:droidicon="http://schemas.android.com/apk/res-auto"` to the top of your xml layout file. 
 Here is an example:
-```
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:droidicon="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:padding="4dp" >
-```
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:droidicon="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="4dp" >
+
 That's it!
 
 <h1>3. Usage</h1>
@@ -82,21 +81,17 @@ You can add a stroke to the icon by doing this:
 This will add a 5 pixel orange stroke to the "fa-user" icon.
 
 <h3>change size</h3>
-```
-droidicon:db_size="40dp"
-```
+`droidicon:db_size="40dp"`
+
 creates a badge that fits inside a 40dp x 40dp square
 
 <h3>add transparency</h3>
-```
-droidicon:db_alpha="125"
-```
+`droidicon:db_alpha="125"`
+
 The alpha value can range from 0-255. 0 means the icon will be invisible, and 255 means it will be full color.
 
 <h3>change padding to create more or less space between icon and badge circle</h3>
-```
-droidicon:db_icon_padding="20dp"
-```
+`droidicon:db_icon_padding="20dp"`
 
 The list of all custom attributes for DroidiconBadge is [here](https://github.com/theDazzler/droidicon/wiki/Custom-attributes-list)
 
@@ -111,69 +106,68 @@ Icon names are like this:
 * **YOUR own icons** Convert and merge all your own icons into a font file(.ttf/.otf..etc, there are plenty of tools available that can convert svg files into fonts, like [IcoMoon](https://icomoon.io/app/)) and name the prefix to anything you like.
 
 The easiest way to add icons without the background is to do it programmatically.
-```
-iconView = findViewById(R.id.test_icon);
-iconImageView = (ImageView)findViewById(R.id.some_image_view);
 
-IconicFontDrawable iconicFontDrawable = new IconicFontDrawable(this.getApplicationContext());
-iconicFontDrawable.setIcon("fa-thumbs-up");
-iconicFontDrawable.setIconColor(getResources().getColor(R.color.light_blue));
+    iconView = findViewById(R.id.test_icon);
+    iconImageView = (ImageView)findViewById(R.id.some_image_view);
 
-//setBackground will fulfill the whole view with icon
-iconView.setBackground(iconicFontDrawable);
+    IconicFontDrawable iconicFontDrawable = new IconicFontDrawable(this.getApplicationContext());
+    iconicFontDrawable.setIcon("fa-thumbs-up");
+    iconicFontDrawable.setIconColor(getResources().getColor(R.color.light_blue));
 
-//OR...set the width and height to the icon and use it as bounded drawables
-iconicFontDrawable..setIntrinsicWidth(x);
-iconicFontDrawable..setIntrinsicHeight(y);
-//setImageDrawable to ImageView
-iconImageView.setImageDrawable(iconicFontDrawable);
-```
+    //setBackground will fulfill the whole view with icon
+    iconView.setBackground(iconicFontDrawable);
+
+    //OR...set the width and height to the icon and use it as bounded drawables
+    iconicFontDrawable..setIntrinsicWidth(x);
+    iconicFontDrawable..setIntrinsicHeight(y);
+    //setImageDrawable to ImageView
+    iconImageView.setImageDrawable(iconicFontDrawable);
+
 This will create a light blue thumbs-up icon without the circular background.
 
 <h3>Init YOUR own icons set</h3>
 1. Generate a font file, and put it into res/raw/
 2. Init your own icons set in app, before you use them.
-```
-//Init your icons name-val mapping
-Map<String, Integer> customMap = new HashMap<String, Integer>();
-customMap.put("custom-1", 0xe600);
-customMap.put("custom-2", 0xe601);
-customMap.put("custom-3", 0xe602);
 
-/**Create a CustomTypefaceHolder
-* The params in the constructor are:
-*  - Prefix name: the prefix you would like to use, make sure this one matches whatever you have in your name-val mapping.
-*  - The font file resource: e.g. Your font file is under res/raw/custom.ttf then put 'R.raw.custom' here.
-*  - Name-val map: the name-val mapping you created before.
-**/
-CustomTypefaceHolder customTypefaceHolder = new CustomTypefaceHolder("custom", R.raw.custom, customMap);
+    //Init your icons name-val mapping
+    Map<String, Integer> customMap = new HashMap<String, Integer>();
+    customMap.put("custom-1", 0xe600);
+    customMap.put("custom-2", 0xe601);
+    customMap.put("custom-3", 0xe602);
 
-//Add it to TypefaceManager.
-TypefaceManager.getInstance().addNewTypefaceHolder(customTypefaceHolder);
+3. Create a CustomTypefaceHolder
+The params in the constructor are:
+ *  - Prefix name: the prefix you would like to use, make sure this one matches whatever you have in your name-val mapping.
+*   - The font file resource: e.g. Your font file is under res/raw/custom.ttf then put 'R.raw.custom' here.
+*   - Name-val map: the name-val mapping you created before.
 
-//That's it! Use it in your app
-IconicFontDrawable customDrawable1 = new IconicFontDrawable(context);
-customDrawable1.setIcon("custom-1");
-```
+    CustomTypefaceHolder customTypefaceHolder = new CustomTypefaceHolder("custom", R.raw.custom, customMap);
+    
+    //Add it to TypefaceManager.
+    TypefaceManager.getInstance().addNewTypefaceHolder(customTypefaceHolder);
+
+    //That's it! Use it in your app
+    IconicFontDrawable customDrawable1 = new IconicFontDrawable(context);
+    customDrawable1.setIcon("custom-1");
+
 
 <h3>add a stroke</h3>
-```
-iconView = findViewById(R.id.test_icon);
 
-IconicFontDrawable iconicFontDrawable = new IconicFontDrawable(this.getApplicationContext());
-iconicFontDrawable.setIcon("fa-thumbs-up");
-iconicFontDrawable.setIconColor(getResources().getColor(R.color.light_blue));
-iconicFontDrawable.setContourColor(getResources().getColor(R.color.dark_blue));
-iconicFontDrawable.setContourWidth(5);
-iconicFontDrawable.drawContour(true);
+    iconView = findViewById(R.id.test_icon);
 
-iconView.setBackground(iconicFontDrawable);
-```
+    IconicFontDrawable iconicFontDrawable = new IconicFontDrawable(this.getApplicationContext());
+    iconicFontDrawable.setIcon("fa-thumbs-up");
+    iconicFontDrawable.setIconColor(getResources().getColor(R.color.light_blue));
+    iconicFontDrawable.setContourColor(getResources().getColor(R.color.dark_blue));
+    iconicFontDrawable.setContourWidth(5);
+    iconicFontDrawable.drawContour(true);
+
+    iconView.setBackground(iconicFontDrawable);
+
 
 <h3>add a ColorFilter</h3>
-```
-iconicFontDrawable.setColorFilter(Color.CYAN, PorterDuff.Mode.MULTIPLY);
-```
+`iconicFontDrawable.setColorFilter(Color.CYAN, PorterDuff.Mode.MULTIPLY);`
+
 Adds a MULTIPLY filter
 
 
