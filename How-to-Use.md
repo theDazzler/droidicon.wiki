@@ -1,6 +1,6 @@
 Welcome to the droidicon wiki!
-<h1>1. Add library project</h1>
-<h3>Android Studio</h3>
+# 1. Add library project
+### Android Studio
 Add this to your build.gradle file:
 
     dependencies {
@@ -15,7 +15,7 @@ replace 'x.y.z' with version number you wish to use
             mavenCentral()
         }
 
-<h1>2. Setup</h1>
+# 2. Setup
 Add this `xmlns:droidicon="http://schemas.android.com/apk/res-auto"` to the top of your xml layout file. 
 Here is an example:
 
@@ -27,7 +27,7 @@ Here is an example:
 
 That's it!
 
-<h1>3. Usage</h1>
+# 3. Usage
 
 # Ready-made Badges
 Ready-made badges can be added to your layout like this:
