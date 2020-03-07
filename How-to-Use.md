@@ -80,17 +80,17 @@ You can add a stroke to the icon by doing this:
 ```
 This will add a 5 pixel orange stroke to the "fa-user" icon.
 
-<h3>change size</h3>
+### change size
 `droidicon:db_size="40dp"`
 
 creates a badge that fits inside a 40dp x 40dp square
 
-<h3>add transparency</h3>
+### add transparency
 `droidicon:db_alpha="125"`
 
 The alpha value can range from 0-255. 0 means the icon will be invisible, and 255 means it will be full color.
 
-<h3>change padding to create more or less space between icon and badge circle</h3>
+### change padding to create more or less space between icon and badge circle
 `droidicon:db_icon_padding="20dp"`
 
 The list of all custom attributes for DroidiconBadge is [here](https://github.com/theDazzler/droidicon/wiki/Custom-attributes-list)
@@ -125,7 +125,7 @@ The easiest way to add icons without the background is to do it programmatically
 
 This will create a light blue thumbs-up icon without the circular background.
 
-<h3>Init YOUR own icons set</h3>
+### Init YOUR own icons set
 1. Generate a font file, and put it into res/raw/
 2. Init your own icons set in app, before you use them.
 
@@ -151,7 +151,7 @@ The params in the constructor are:
      `customDrawable1.setIcon("custom-1");`
 
 
-<h3>add a stroke</h3>
+### add a stroke
 
     iconView = findViewById(R.id.test_icon);
 
@@ -165,7 +165,7 @@ The params in the constructor are:
     iconView.setBackground(iconicFontDrawable);
 
 
-<h3>add a ColorFilter</h3>
+### add a ColorFilter
 `iconicFontDrawable.setColorFilter(Color.CYAN, PorterDuff.Mode.MULTIPLY);`
 
 Adds a MULTIPLY filter
